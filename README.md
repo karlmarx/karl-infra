@@ -1,6 +1,6 @@
 # Karl's Infrastructure
 
-> Auto-updated daily from GitHub commits. Last update: 2026-11-29
+> Auto-updated daily from GitHub commits. Last update: 2026-11-30
 
 ## Overview
 
@@ -96,11 +96,11 @@ See [infra/domain-93fyi.md](infra/domain-93fyi.md) for full DNS details.
 
 <!-- RECENT_CHANGES_START -->
 ### sites-93fyi
-- Add Platinum dolphin encounter notes (2026-11-26)
-- Mark reserved-seat show times on the seaworld plan (2026-11-26)
-- Filter the food list by Google rating and show ratings (2026-11-26)
-- Weekend plan: switch day when the link's day changes (2026-11-26)
-- Add Korean BBQ and Asian picks near SeaWorld (2026-11-26)
+- mummy: keep people's proportions when pasting a seat (#7) (2026-11-30)
+- mummy: protect each ride's printed frame with preset polygons (#6) (2026-11-29)
+- mummy: keep the ride's frame art on top of pasted seats (#4) (2026-11-29)
+- mummy: hide the empty-state overlay once photos load; ride-neutral grid hint (#3) (2026-11-29)
+- Add mummy.93.fyi: Every Seat ride photo stacker (#2) (2026-11-29)
 <!-- RECENT_CHANGES_END -->
 
 ## Future Plans

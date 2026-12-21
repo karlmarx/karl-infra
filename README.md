@@ -1,6 +1,6 @@
 # Karl's Infrastructure
 
-> Auto-updated daily from GitHub commits. Last update: 2026-12-20
+> Auto-updated daily from GitHub commits. Last update: 2026-12-21
 
 ## Overview
 
@@ -95,6 +95,13 @@ See [infra/domain-93fyi.md](infra/domain-93fyi.md) for full DNS details.
 ## Recent Changes
 
 <!-- RECENT_CHANGES_START -->
+### sites-93fyi
+- Merge pull request #75 from karlmarx/id4-collapsible (2026-12-21)
+- id4: shorter page with summaries, quick cards and collapsible sections; 2023 vs 2024 notes (2026-12-21)
+- film: yellow body lines tracked frame by frame in the loops (#74) (2026-12-21)
+- film: accurate caption on the body photos page (#73) (2026-12-21)
+- film: top 3 loops use the tight player crop (#72) (2026-12-21)
+
 ### find-hub-tracker
 - feat: add all GoogleFindMyTools runtime deps and fix auth flow (2026-04-13)
 - Add selenium, undetected-chromedriver, setuptools deps for auth flow (2026-04-02)

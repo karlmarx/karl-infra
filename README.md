@@ -1,6 +1,6 @@
 # Karl's Infrastructure
 
-> Auto-updated daily from GitHub commits. Last update: 2026-12-21
+> Auto-updated daily from GitHub commits. Last update: 2026-12-22
 
 ## Overview
 
@@ -96,18 +96,11 @@ See [infra/domain-93fyi.md](infra/domain-93fyi.md) for full DNS details.
 
 <!-- RECENT_CHANGES_START -->
 ### sites-93fyi
-- Merge pull request #75 from karlmarx/id4-collapsible (2026-12-21)
-- id4: shorter page with summaries, quick cards and collapsible sections; 2023 vs 2024 notes (2026-12-21)
-- film: yellow body lines tracked frame by frame in the loops (#74) (2026-12-21)
-- film: accurate caption on the body photos page (#73) (2026-12-21)
-- film: top 3 loops use the tight player crop (#72) (2026-12-21)
-
-### find-hub-tracker
-- feat: add all GoogleFindMyTools runtime deps and fix auth flow (2026-04-13)
-- Add selenium, undetected-chromedriver, setuptools deps for auth flow (2026-04-02)
-- Merge pull request #6 from karlmarx/claude/add-healthchecks-ping-DlWgs (2026-04-02)
-- fix: handle empty DEVICES_TO_TRACK in .env without JSON parse error (2026-03-31)
-- Merge pull request #5 from karlmarx/claude/add-healthchecks-ping-DlWgs (2026-03-31)
+- Merge pull request #82 from karlmarx/id4-simple (2026-12-22)
+- id4: simpler card layout with icons, fuse 3 diagram, brake does not stay off (2026-12-22)
+- Merge pull request #81 from karlmarx/id4-brake-sticky (2026-12-22)
+- id4: make clear the rear auto brake off setting does not stay off (2026-12-22)
+- Merge pull request #80 from karlmarx/id4-more-tips (2026-12-22)
 <!-- RECENT_CHANGES_END -->
 
 ## Future Plans

@@ -1,6 +1,6 @@
 # Karl's Infrastructure
 
-> Auto-updated daily from GitHub commits. Last update: 2026-12-22
+> Auto-updated daily from GitHub commits. Last update: 2026-12-23
 
 ## Overview
 
@@ -96,11 +96,11 @@ See [infra/domain-93fyi.md](infra/domain-93fyi.md) for full DNS details.
 
 <!-- RECENT_CHANGES_START -->
 ### sites-93fyi
+- film: Karl's view is the default; other players keep their own links (#83) (2026-12-22)
 - Merge pull request #82 from karlmarx/id4-simple (2026-12-22)
 - id4: simpler card layout with icons, fuse 3 diagram, brake does not stay off (2026-12-22)
 - Merge pull request #81 from karlmarx/id4-brake-sticky (2026-12-22)
 - id4: make clear the rear auto brake off setting does not stay off (2026-12-22)
-- Merge pull request #80 from karlmarx/id4-more-tips (2026-12-22)
 <!-- RECENT_CHANGES_END -->
 
 ## Future Plans

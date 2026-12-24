@@ -1,6 +1,6 @@
 # Karl's Infrastructure
 
-> Auto-updated daily from GitHub commits. Last update: 2026-12-23
+> Auto-updated daily from GitHub commits. Last update: 2026-12-24
 
 ## Overview
 
@@ -96,11 +96,11 @@ See [infra/domain-93fyi.md](infra/domain-93fyi.md) for full DNS details.
 
 <!-- RECENT_CHANGES_START -->
 ### sites-93fyi
-- film: Karl's view is the default; other players keep their own links (#83) (2026-12-22)
-- Merge pull request #82 from karlmarx/id4-simple (2026-12-22)
-- id4: simpler card layout with icons, fuse 3 diagram, brake does not stay off (2026-12-22)
-- Merge pull request #81 from karlmarx/id4-brake-sticky (2026-12-22)
-- id4: make clear the rear auto brake off setting does not stay off (2026-12-22)
+- Thirst Trip: design and accessibility review fixes (#94) (2026-12-24)
+- thirsttrip: center buttons, shorter lists with a show-all button, https link (#93) (2026-12-24)
+- Add Thirst Trip (thirsttrip.93.fyi): ideas for Berlin, Amsterdam and Cologne in spring 2027 (#92) (2026-12-24)
+- film: Dec 20 reaching drill no longer cites the rally 21 toss; lob fix links a how-to video (#91) (2026-12-23)
+- film: Dec 19 intro no longer claims 12 to 20 second clips (#90) (2026-12-23)
 <!-- RECENT_CHANGES_END -->
 
 ## Future Plans

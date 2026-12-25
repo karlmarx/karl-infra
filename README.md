@@ -1,6 +1,6 @@
 # Karl's Infrastructure
 
-> Auto-updated daily from GitHub commits. Last update: 2026-12-24
+> Auto-updated daily from GitHub commits. Last update: 2026-12-25
 
 ## Overview
 
@@ -96,11 +96,11 @@ See [infra/domain-93fyi.md](infra/domain-93fyi.md) for full DNS details.
 
 <!-- RECENT_CHANGES_START -->
 ### sites-93fyi
-- Thirst Trip: design and accessibility review fixes (#94) (2026-12-24)
-- thirsttrip: center buttons, shorter lists with a show-all button, https link (#93) (2026-12-24)
-- Add Thirst Trip (thirsttrip.93.fyi): ideas for Berlin, Amsterdam and Cologne in spring 2027 (#92) (2026-12-24)
-- film: Dec 20 reaching drill no longer cites the rally 21 toss; lob fix links a how-to video (#91) (2026-12-23)
-- film: Dec 19 intro no longer claims 12 to 20 second clips (#90) (2026-12-23)
+- Film: no first person on the site; Serving page labels Claude's frame check and Gemini's review by name (#102) (2026-12-25)
+- Film serve lab: move side panels below the top bar on phones (#101) (2026-12-25)
+- Film serve lab: host three.js r128 on the site and show a note where a browser has no WebGL (#100) (2026-12-25)
+- Film: Gemini's 3D serve lab on its own page, labeled as Gemini's drawing, linked from Serving (#99) (2026-12-25)
+- Film: new Serving page with Karl's 5 serves (normal and quarter speed), my frame check and Gemini's review, plus a spot for the 3D lab (#98) (2026-12-25)
 <!-- RECENT_CHANGES_END -->
 
 ## Future Plans

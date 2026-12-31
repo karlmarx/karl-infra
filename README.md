@@ -1,6 +1,6 @@
 # Karl's Infrastructure
 
-> Auto-updated daily from GitHub commits. Last update: 2026-12-30
+> Auto-updated daily from GitHub commits. Last update: 2026-12-31
 
 ## Overview
 
@@ -95,13 +95,6 @@ See [infra/domain-93fyi.md](infra/domain-93fyi.md) for full DNS details.
 ## Recent Changes
 
 <!-- RECENT_CHANGES_START -->
-### sites-93fyi
-- ballsdeep: add Stephan to the roster (6) (2026-12-29)
-- Film: lead with the best features; section pills at the top and a grouped All features menu (#103) (2026-12-28)
-- Film: no first person on the site; Serving page labels Claude's frame check and Gemini's review by name (#102) (2026-12-25)
-- Film serve lab: move side panels below the top bar on phones (#101) (2026-12-25)
-- Film serve lab: host three.js r128 on the site and show a note where a browser has no WebGL (#100) (2026-12-25)
-
 ### ldapeek
 - Merge pull request #1 from karlmarx/repo-setup-iawmca (2026-12-26)
 - Add build plan, agent instructions, README and gitignore (2026-12-26)
